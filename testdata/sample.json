@@ -1,0 +1,184 @@
+{
+  "version": 0.6,
+  "generator": "vilnius_sacra synthetic test fixture (not live Overpass data)",
+  "osm3s": {
+    "timestamp_osm_base": "2026-01-01T00:00:00Z"
+  },
+  "elements": [
+    {
+      "type": "relation",
+      "id": 1529146,
+      "tags": {
+        "boundary": "administrative",
+        "name": "Vilnius (synthetic fixture boundary marker)"
+      }
+    },
+    {
+      "type": "count",
+      "id": 0,
+      "tags": {
+        "nodes": "0",
+        "ways": "0",
+        "relations": "0",
+        "areas": "1",
+        "total": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 101,
+      "lat": 54.69,
+      "lon": 25.28,
+      "tags": {
+        "name": "Bandomoji Šv. Onos bažnyčia",
+        "amenity": "place_of_worship",
+        "religion": "christian",
+        "denomination": "roman_catholic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 201,
+      "tags": {
+        "name": "Bandomoji Šv. Onos bažnyčia",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "addr:street": "Bandomoji g.",
+        "addr:housenumber": "1"
+      },
+      "center": {
+        "lat": 54.69001,
+        "lon": 25.28001
+      }
+    },
+    {
+      "type": "way",
+      "id": 202,
+      "tags": {
+        "name": "Bandomoji katedra",
+        "building": "cathedral",
+        "amenity": "place_of_worship",
+        "religion": "christian",
+        "denomination": "roman_catholic",
+        "heritage": "2"
+      },
+      "center": {
+        "lat": 54.703,
+        "lon": 25.303
+      }
+    },
+    {
+      "type": "node",
+      "id": 102,
+      "lat": 54.69015,
+      "lon": 25.2801,
+      "tags": {
+        "name": "Bandomoji koplyčia",
+        "building": "chapel",
+        "amenity": "place_of_worship",
+        "religion": "christian",
+        "denomination": "roman_catholic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 203,
+      "tags": {
+        "name": "Bandomoji senoji bažnyčia",
+        "building": "church",
+        "historic": "church",
+        "start_date": "18th century"
+      },
+      "center": {
+        "lat": 54.7,
+        "lon": 25.26
+      }
+    },
+    {
+      "type": "way",
+      "id": 204,
+      "tags": {
+        "name": "Bandomoji apleista bažnyčia",
+        "disused:building": "church"
+      },
+      "center": {
+        "lat": 54.66,
+        "lon": 25.31
+      }
+    },
+    {
+      "type": "node",
+      "id": 103,
+      "lat": 54.72,
+      "lon": 25.28,
+      "tags": {
+        "name": "Bandomoji stačiatikių bendruomenė",
+        "amenity": "place_of_worship",
+        "religion": "christian",
+        "denomination": "orthodox"
+      }
+    },
+    {
+      "type": "node",
+      "id": 104,
+      "lat": 54.68,
+      "lon": 25.27,
+      "tags": {
+        "name": "Bandomoji sinagoga",
+        "building": "synagogue",
+        "amenity": "place_of_worship",
+        "religion": "jewish"
+      }
+    },
+    {
+      "type": "node",
+      "id": 105,
+      "lat": 54.68,
+      "lon": 25.29,
+      "tags": {
+        "amenity": "place_of_worship"
+      }
+    },
+    {
+      "type": "way",
+      "id": 205,
+      "tags": {
+        "name": "Bandomoji neaiški bažnyčia",
+        "building": "church",
+        "amenity": "place_of_worship",
+        "disused": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 201,
+      "tags": {
+        "name": "Bandomoji Šv. Onos bažnyčia",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "addr:street": "Bandomoji g.",
+        "addr:housenumber": "1"
+      },
+      "center": {
+        "lat": 54.69001,
+        "lon": 25.28001
+      }
+    },
+    {
+      "type": "node",
+      "id": 0,
+      "lat": 54.69,
+      "lon": 25.28,
+      "tags": {
+        "building": "church"
+      }
+    },
+    {
+      "type": "count",
+      "id": 0,
+      "tags": {
+        "total": "12"
+      }
+    }
+  ]
+}
